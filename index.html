@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buffit Ireland | Wood Floor Restoration – Wicklow & Wexford</title>
+  <meta name="description" content="Professional dust-free wood floor restoration in Wicklow and Wexford. Clean, revive, renew or fully restore your hardwood floors without the mess." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold:       #02C39A;
+      --gold-light: #5CE1E6;
+      --dark:       #0A0962;
+      --charcoal:   #3e3e3e;
+      --mid:        #4A4A4A;
+      --light:      #f0f8ff;
+      --white:      #FFFFFF;
+      --green:      #02C39A;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Open Sans', sans-serif; background: var(--white); color: var(--dark); }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--dark);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+    }
+    .nav-logo { text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+    .nav-logo img { height: 40px; width: auto; }
+    .nav-logo span {
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1rem;
+      color: var(--gold-light); letter-spacing: 1px;
+    }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      color: #ccc; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: .85rem;
+      letter-spacing: 1px; text-transform: uppercase;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold); color: var(--dark);
+      padding: .6rem 1.4rem; border-radius: 4px;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .85rem;
+      letter-spacing: 1px; text-transform: uppercase;
+      text-decoration: none; transition: background .2s;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #0A0962 0%, #050550 60%, #0d0b80 100%);
+      min-height: 88vh;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 5rem 5%;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8a84b' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      opacity: .6;
+    }
+    .hero-inner { position: relative; max-width: 820px; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(200,168,75,.15); border: 1px solid var(--gold);
+      color: var(--gold); padding: .4rem 1.2rem; border-radius: 20px;
+      font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: .78rem;
+      letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800; font-size: clamp(2rem, 5vw, 3.6rem);
+      color: var(--white); line-height: 1.15; margin-bottom: 1.5rem;
+    }
+    .hero h1 em { color: var(--gold); font-style: normal; }
+    .hero p {
+      color: #bbb; font-size: 1.1rem; line-height: 1.7;
+      max-width: 600px; margin: 0 auto 2.5rem;
+    }
+    .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--gold); color: var(--dark);
+      padding: 1rem 2.2rem; border-radius: 4px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .95rem;
+      letter-spacing: .5px; transition: background .2s, transform .1s;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent; color: var(--white);
+      border: 2px solid rgba(255,255,255,.35);
+      padding: 1rem 2.2rem; border-radius: 4px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .95rem;
+      letter-spacing: .5px; transition: border-color .2s, color .2s;
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    .hero-stats {
+      display: flex; justify-content: center; gap: 3rem; margin-top: 3.5rem;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 2rem; color: var(--gold);
+    }
+    .stat-label { color: #888; font-size: .82rem; letter-spacing: 1px; text-transform: uppercase; }
+
+    /* ── SECTION BASE ── */
+    section { padding: 5rem 5%; }
+    .section-label {
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .75rem;
+      letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: .6rem;
+    }
+    .section-title {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--dark);
+      margin-bottom: 1rem;
+    }
+    .section-sub { color: var(--mid); font-size: 1rem; line-height: 1.7; max-width: 600px; }
+    .text-center { text-align: center; }
+    .text-center .section-sub { margin: 0 auto; }
+
+    /* ── OFFER BANNER ── */
+    #special-offer {
+      background: var(--gold);
+      padding: 1.6rem 5%; text-align: center;
+    }
+    #special-offer p {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: 1rem; color: var(--dark); letter-spacing: .5px;
+    }
+    #special-offer strong { font-size: 1.1rem; }
+    #special-offer a { color: var(--dark); }
+
+    /* ── SERVICES / PRICING ── */
+    #services { background: var(--light); }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .price-card {
+      background: var(--white); border-radius: 8px;
+      padding: 2rem 1.8rem; border: 2px solid transparent;
+      transition: border-color .2s, transform .2s, box-shadow .2s;
+      position: relative;
+    }
+    .price-card:hover {
+      border-color: var(--gold); transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,.1);
+    }
+    .price-card.popular {
+      border-color: var(--gold);
+      box-shadow: 0 8px 24px rgba(200,168,75,.2);
+    }
+    .popular-badge {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+      background: var(--gold); color: var(--dark);
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .7rem;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      padding: .3rem .9rem; border-radius: 20px;
+    }
+    .card-icon {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.2rem; font-size: 1.4rem;
+    }
+    .card-name {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.25rem; color: var(--dark); margin-bottom: .3rem;
+    }
+    .card-price {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 2rem; color: var(--gold); margin-bottom: .8rem;
+    }
+    .card-price span { font-size: 1rem; font-weight: 600; color: var(--mid); }
+    .card-desc { color: var(--mid); font-size: .9rem; line-height: 1.6; margin-bottom: 1.2rem; }
+    .card-features { list-style: none; }
+    .card-features li {
+      font-size: .87rem; color: var(--mid); padding: .3rem 0;
+      display: flex; align-items: center; gap: .5rem;
+    }
+    .card-features li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+
+    /* ── EXTRAS ── */
+    #bonus-extras { background: var(--white); }
+    .extras-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .extra-card {
+      background: var(--light); border-radius: 8px; padding: 1.8rem 1.5rem;
+      text-align: center;
+    }
+    .extra-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+    .extra-title {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: 1rem; color: var(--dark); margin-bottom: .5rem;
+    }
+    .extra-desc { font-size: .88rem; color: var(--mid); line-height: 1.6; }
+
+    /* ── GUARANTEE ── */
+    #guarantee {
+      background: var(--dark);
+      color: var(--white);
+    }
+    .guarantee-inner {
+      max-width: 900px; margin: 0 auto; text-align: center;
+    }
+    #guarantee .section-title { color: var(--white); }
+    .guarantee-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .g-card {
+      background: rgba(255,255,255,.06); border: 1px solid rgba(200,168,75,.25);
+      border-radius: 8px; padding: 2rem 1.5rem; text-align: center;
+    }
+    .g-icon { font-size: 2.4rem; margin-bottom: 1rem; }
+    .g-title {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: 1.05rem; color: var(--gold); margin-bottom: .6rem;
+    }
+    .g-desc { font-size: .9rem; color: #aaa; line-height: 1.6; }
+
+    /* ── BEFORE & AFTER ── */
+    #before-after { background: var(--light); }
+    .ba-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .ba-card {
+      background: var(--white); border-radius: 8px; overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,.08);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .ba-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,.15); }
+    .ba-card.full img { width: 100%; height: 260px; object-fit: cover; display: block; }
+    .ba-split { display: grid; grid-template-columns: 1fr 1fr; height: 260px; }
+    .ba-split img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ba-split-label { position: relative; overflow: hidden; }
+    .ba-split-label::after {
+      content: attr(data-label);
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(0,0,0,.6); color: #fff;
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: .68rem; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: .25rem .6rem; border-radius: 4px;
+    }
+    .ba-info { padding: 1.2rem 1.5rem; }
+    .ba-type {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: .9rem; color: var(--dark); margin-bottom: .3rem;
+    }
+    .ba-location { font-size: .82rem; color: var(--mid); }
+    .ba-service {
+      display: inline-block; margin-top: .6rem;
+      background: rgba(2,195,154,.12); color: var(--gold);
+      font-size: .75rem; font-weight: 600; font-family: 'Montserrat', sans-serif;
+      padding: .25rem .7rem; border-radius: 20px; letter-spacing: .5px;
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { background: var(--white); }
+    .testi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .testi-card {
+      background: var(--light); border-radius: 8px; padding: 2rem;
+      border-left: 4px solid var(--gold);
+    }
+    .testi-stars { color: var(--gold); font-size: 1.1rem; margin-bottom: .8rem; }
+    .testi-text { color: var(--mid); font-size: .92rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+    .testi-name {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: .88rem; color: var(--dark);
+    }
+    .testi-role { font-size: .8rem; color: #999; }
+
+    /* ── AREAS ── */
+    #areas { background: var(--light); }
+    .areas-list {
+      display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem;
+    }
+    .area-tag {
+      background: var(--white); border: 1px solid #ddd; border-radius: 20px;
+      padding: .4rem 1.1rem; font-size: .88rem; color: var(--mid);
+      font-family: 'Montserrat', sans-serif; font-weight: 600;
+    }
+    .area-tag.active {
+      background: var(--gold); color: var(--dark); border-color: var(--gold);
+    }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--charcoal); color: var(--white); }
+    .contact-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;
+      max-width: 1000px; margin: 0 auto;
+    }
+    #contact .section-title { color: var(--white); }
+    #contact .section-sub { color: #aaa; }
+    .contact-details { margin-top: 2rem; display: flex; flex-direction: column; gap: 1.2rem; }
+    .contact-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .contact-icon {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(200,168,75,.15); border: 1px solid rgba(200,168,75,.3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .contact-text strong {
+      font-family: 'Montserrat', sans-serif; font-weight: 700;
+      font-size: .85rem; color: var(--gold); display: block; margin-bottom: .2rem;
+    }
+    .contact-text a, .contact-text p {
+      color: #bbb; font-size: .92rem; text-decoration: none;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: .4rem; }
+    .form-group label {
+      font-size: .8rem; font-weight: 600; color: #888;
+      font-family: 'Montserrat', sans-serif; letter-spacing: .5px; text-transform: uppercase;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15);
+      border-radius: 4px; padding: .75rem 1rem; color: var(--white);
+      font-family: 'Open Sans', sans-serif; font-size: .92rem;
+      transition: border-color .2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--gold);
+    }
+    .form-group select option { background: var(--charcoal); }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .btn-submit {
+      background: var(--gold); color: var(--dark); border: none;
+      padding: 1rem 2rem; border-radius: 4px; cursor: pointer;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .95rem;
+      letter-spacing: .5px; transition: background .2s; width: 100%;
+    }
+    .btn-submit:hover { background: var(--gold-light); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark); color: #888;
+      padding: 2rem 5%; text-align: center;
+    }
+    .footer-logo {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.4rem; color: var(--gold); letter-spacing: 2px;
+      margin-bottom: .5rem;
+    }
+    .footer-logo span { color: #666; }
+    footer p { font-size: .82rem; line-height: 1.6; }
+    footer a { color: var(--gold); text-decoration: none; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 0 4%; }
+      .nav-links { display: none; }
+      .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <img src="https://content.app-sources.com/s/204619324025429331/uploads/Logo/Buffit_Logo-7148148.png?format=webp" alt="Buffit" />
+      <span>.ie</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#special-offer">Special Offer</a></li>
+      <li><a href="#services">Pricing</a></li>
+      <li><a href="#bonus-extras">Extras</a></li>
+      <li><a href="#guarantee">Guarantee</a></li>
+      <li><a href="#before-after">Before &amp; After</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get a Free Quote</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Wicklow &amp; Wexford's Floor Restoration Specialists</div>
+      <h1>Bring Your Hardwood Floors<br/>Back to Life — <em>Without the Dust,<br/>Mess or Disruption</em></h1>
+      <p>From a deep dust-free buff to a full professional restoration, we renew what others replace. Serving homes and businesses across County Wicklow and County Wexford.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get My Free Quote</a>
+        <a href="#before-after" class="btn-outline">See the Results</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Floors Restored</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Dust-Free Process</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">14-Day</div>
+          <div class="stat-label">Satisfaction Warranty</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIAL OFFER -->
+  <div id="special-offer">
+    <p>🎉 <strong>Launch Offer — New Ireland Branch:</strong> Book before 31 August 2026 and receive a <strong>FREE on-site demonstration</strong> with any service. No obligation. <a href="#contact">Claim your free demo →</a></p>
+  </div>
+
+  <!-- SERVICES / PRICING -->
+  <section id="services">
+    <div class="text-center">
+      <div class="section-label">Our Services</div>
+      <h2 class="section-title">Choose the Right Level of Restoration</h2>
+      <p class="section-sub">Every floor is different. We assess yours and recommend the right solution — no upselling, no guesswork.</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <div class="card-icon">🧹</div>
+        <div class="card-name">Clean-It</div>
+        <div class="card-price">€15 <span>/m²</span></div>
+        <div class="card-desc">Powerful clean and dry buff to remove dirt, grime and product build-up. Ideal for well-maintained floors needing a refresh.</div>
+        <ul class="card-features">
+          <li>Dust-free clean &amp; buff</li>
+          <li>Removes surface dirt &amp; build-up</li>
+          <li>Restores natural sheen</li>
+          <li>Minimum disruption</li>
+        </ul>
+      </div>
+
+      <div class="price-card popular">
+        <div class="popular-badge">Most Popular</div>
+        <div class="card-icon">✨</div>
+        <div class="card-name">Revive-It</div>
+        <div class="card-price">€25 <span>/m²</span></div>
+        <div class="card-desc">Deep clean with a maintenance coat to reduce light scratches and bring dull floors back to a healthy glow.</div>
+        <ul class="card-features">
+          <li>Deep clean &amp; maintenance coat</li>
+          <li>Reduces light scratches</li>
+          <li>Protects existing finish</li>
+          <li>Same-day use restored</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <div class="card-icon">🔨</div>
+        <div class="card-name">Renew-It</div>
+        <div class="card-price">from €35 <span>/m²</span></div>
+        <div class="card-desc">Light resand and recoat for sealed or oiled floors with surface damage. Removes deeper scratches and refreshes the finish.</div>
+        <ul class="card-features">
+          <li>Light resand &amp; recoat</li>
+          <li>Removes deeper scratches</li>
+          <li>Choice of finish (oil or lacquer)</li>
+          <li>3-coat protection</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <div class="card-icon">🏆</div>
+        <div class="card-name">Restore-It</div>
+        <div class="card-price">from €50 <span>/m²</span></div>
+        <div class="card-desc">Our premium full dust-free sanding and resealing service using the HG Hyper I-4Wood system. For floors with serious wear, staining or damage.</div>
+        <ul class="card-features">
+          <li>Full dust-free sanding</li>
+          <li>HG Hyper I-4Wood sealing system</li>
+          <li>Stain &amp; damage treatment</li>
+          <li>Gap filling included</li>
+          <li>Premium protective finish</li>
+        </ul>
+      </div>
+
+    </div>
+    <p style="text-align:center;margin-top:2rem;font-size:.85rem;color:#999;">Prices are per m² ex VAT. A minimum call-out charge applies. <a href="#contact" style="color:var(--gold);">Contact us for a free on-site quote.</a></p>
+  </section>
+
+  <!-- BONUS EXTRAS -->
+  <section id="bonus-extras">
+    <div class="text-center">
+      <div class="section-label">Bonus Extras</div>
+      <h2 class="section-title">Included With Every Job</h2>
+      <p class="section-sub">We go beyond the basics so every project is done right, first time.</p>
+    </div>
+    <div class="extras-grid">
+      <div class="extra-card">
+        <div class="extra-icon">🔍</div>
+        <div class="extra-title">Free On-Site Demo</div>
+        <div class="extra-desc">We demonstrate our process on a small area of your floor before you commit — so you see the results before spending a penny.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🚫</div>
+        <div class="extra-title">Dust-Free Technology</div>
+        <div class="extra-desc">Our commercial-grade equipment captures 99% of dust at source. No dustsheets needed, no mess left behind.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🪵</div>
+        <div class="extra-title">Stain &amp; Damage Treatment</div>
+        <div class="extra-desc">Water marks, wine stains, pet damage — we assess and treat problem areas as part of your restoration.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🔩</div>
+        <div class="extra-title">Knot &amp; Crack Filling</div>
+        <div class="extra-desc">Gaps, knots and cracks are filled with colour-matched filler so your floor looks seamless once done.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🛋️</div>
+        <div class="extra-title">Furniture Moving</div>
+        <div class="extra-desc">Our crew handles moving and replacing light furniture — no extra charge for standard rooms.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">📋</div>
+        <div class="extra-title">Floor Care Advice</div>
+        <div class="extra-desc">After every job we leave you with a tailored care guide so your floor stays looking great for years to come.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section id="guarantee">
+    <div class="guarantee-inner">
+      <div class="section-label">Our Promise</div>
+      <h2 class="section-title">You're 100% Protected</h2>
+      <p style="color:#aaa;font-size:1rem;line-height:1.7;max-width:580px;margin:0 auto;">We stand behind every job. If you're not happy, we make it right — simple as that.</p>
+      <div class="guarantee-cards">
+        <div class="g-card">
+          <div class="g-icon">🛡️</div>
+          <div class="g-title">Zero-Risk Guarantee</div>
+          <div class="g-desc">If you can't see a visible improvement after our service, you don't owe us a cent. No arguments, no small print.</div>
+        </div>
+        <div class="g-card">
+          <div class="g-icon">📅</div>
+          <div class="g-title">14-Day Warranty</div>
+          <div class="g-desc">Not satisfied within 14 days of completion? We'll return and fix it for free — no questions asked.</div>
+        </div>
+        <div class="g-card">
+          <div class="g-icon">💰</div>
+          <div class="g-title">50% Deposit Only</div>
+          <div class="g-desc">You pay 50% to book. The balance is only due once the job is complete and you're happy with the results.</div>
+        </div>
+        <div class="g-card">
+          <div class="g-icon">🏅</div>
+          <div class="g-title">Fully Insured</div>
+          <div class="g-desc">We carry full public liability insurance for every job in Ireland, giving you complete peace of mind.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE & AFTER -->
+  <section id="before-after">
+    <div class="text-center">
+      <div class="section-label">Transformations</div>
+      <h2 class="section-title">Before &amp; After</h2>
+      <p class="section-sub">Real results from real homes and businesses in Wicklow and Wexford.</p>
+    </div>
+    <div class="ba-grid">
+
+      <div class="ba-card full">
+        <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_And_After_1-6766626.webp?format=webp" alt="Before and after floor restoration" loading="lazy" />
+        <div class="ba-info">
+          <div class="ba-type">Hardwood Floor — Full Restoration</div>
+          <div class="ba-location">Professional Dust-Free Result</div>
+          <span class="ba-service">Restore-It</span>
+        </div>
+      </div>
+
+      <div class="ba-card full">
+        <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_And_After_2-6766627.webp?format=webp" alt="Before and after floor restoration" loading="lazy" />
+        <div class="ba-info">
+          <div class="ba-type">Timber Floor — Resand &amp; Reseal</div>
+          <div class="ba-location">Light Resand &amp; Recoat</div>
+          <span class="ba-service">Renew-It</span>
+        </div>
+      </div>
+
+      <div class="ba-card full">
+        <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_and_After_8-8246068.webp?format=webp" alt="Before and after floor restoration" loading="lazy" />
+        <div class="ba-info">
+          <div class="ba-type">Worn Hardwood — Deep Restoration</div>
+          <div class="ba-location">Premium Finish Achieved</div>
+          <span class="ba-service">Restore-It</span>
+        </div>
+      </div>
+
+      <div class="ba-card">
+        <div class="ba-split">
+          <div class="ba-split-label" data-label="BEFORE">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_1-6766626.webp?format=webp" alt="Before restoration" loading="lazy" />
+          </div>
+          <div class="ba-split-label" data-label="AFTER">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_After1-6766625.webp?format=webp" alt="After restoration" loading="lazy" />
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">Dull Hardwood — Revived &amp; Sealed</div>
+          <div class="ba-location">Side-by-Side Comparison</div>
+          <span class="ba-service">Revive-It</span>
+        </div>
+      </div>
+
+      <div class="ba-card">
+        <div class="ba-split">
+          <div class="ba-split-label" data-label="BEFORE">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_2-6766626.webp?format=webp" alt="Before restoration" loading="lazy" />
+          </div>
+          <div class="ba-split-label" data-label="AFTER">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_After_2-6766625.webp?format=webp" alt="After restoration" loading="lazy" />
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">Scratched Floor — Full Resand</div>
+          <div class="ba-location">Side-by-Side Comparison</div>
+          <span class="ba-service">Renew-It</span>
+        </div>
+      </div>
+
+      <div class="ba-card">
+        <div class="ba-split">
+          <div class="ba-split-label" data-label="BEFORE">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_Before_3-6766626.webp?format=webp" alt="Before restoration" loading="lazy" />
+          </div>
+          <div class="ba-split-label" data-label="AFTER">
+            <img src="https://content.app-sources.com/s/204619324025429331/uploads/Images/Buffit_After_3-6766625.webp?format=webp" alt="After restoration" loading="lazy" />
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">Damaged Boards — Premium Restore</div>
+          <div class="ba-location">Side-by-Side Comparison</div>
+          <span class="ba-service">Restore-It</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="text-center">
+      <div class="section-label">Client Reviews</div>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">Trusted by homeowners, landlords and hospitality venues.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our wooden floors have never looked better! Buffit did a fantastic job of deep cleaning them. Professional from start to finish."</p>
+        <div class="testi-name">Madri</div>
+        <div class="testi-role">KinderArk</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The team exceeded my expectations. Excellent communication throughout and the results were absolutely stunning. Would recommend without hesitation."</p>
+        <div class="testi-name">Jacqui Buckland</div>
+        <div class="testi-role">Painted Door Design</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Professional, yet so personable. The results were impeccable — the floor looks like it was just laid. Incredible transformation."</p>
+        <div class="testi-name">Anja Taschner</div>
+        <div class="testi-role">cosmafolia.co.za</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas">
+    <div class="section-label">Where We Work</div>
+    <h2 class="section-title">Covering the East of Ireland</h2>
+    <p class="section-sub">We're based in the east of Ireland and cover all of County Wicklow and County Wexford, including surrounding areas.</p>
+    <div class="areas-list">
+      <span class="area-tag active">County Wicklow</span>
+      <span class="area-tag active">County Wexford</span>
+      <span class="area-tag">Wicklow Town</span>
+      <span class="area-tag">Arklow</span>
+      <span class="area-tag">Bray</span>
+      <span class="area-tag">Greystones</span>
+      <span class="area-tag">Rathdrum</span>
+      <span class="area-tag">Baltinglass</span>
+      <span class="area-tag">Wexford Town</span>
+      <span class="area-tag">Enniscorthy</span>
+      <span class="area-tag">Gorey</span>
+      <span class="area-tag">New Ross</span>
+      <span class="area-tag">Bunclody</span>
+      <span class="area-tag">Courtown</span>
+      <span class="area-tag">Kilmuckridge</span>
+    </div>
+    <p style="margin-top:1.5rem;font-size:.88rem;color:#999;">Not sure if we cover your area? <a href="#contact" style="color:var(--gold);">Get in touch and we'll let you know.</a></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div>
+        <div class="section-label">Contact Us</div>
+        <h2 class="section-title">Get Your Free<br/>On-Site Quote</h2>
+        <p class="section-sub">No obligation, no pressure. We visit your property, assess your floors and give you a clear, honest price.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+27000000000">+27 000 000 0000</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <strong>Alternative Number</strong>
+              <a href="tel:+27000000000">+27 000 000 0000</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <strong>Service Area</strong>
+              <p>County Wicklow &amp; County Wexford, Ireland</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div class="contact-text">
+              <strong>Hours</strong>
+              <p>Mon–Fri: 8am–6pm &nbsp;|&nbsp; Sat: 9am–4pm</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="085 000 0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="jane@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service">
+              <option value="">— Select a service —</option>
+              <option>Clean-It (€15/m²)</option>
+              <option>Revive-It (€25/m²)</option>
+              <option>Renew-It (from €35/m²)</option>
+              <option>Restore-It (from €50/m²)</option>
+              <option>Not sure — please advise</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Floors</label>
+            <textarea id="message" placeholder="Approximate floor size, type of wood, current condition, location..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send My Free Quote Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <img src="https://content.app-sources.com/s/204619324025429331/uploads/Logo/Buffit_Logo-7148148.png?format=webp" alt="Buffit" style="height:48px;width:auto;margin-bottom:.5rem;" />
+    </div>
+    <p>Professional Wood Floor Restoration &nbsp;|&nbsp; County Wicklow &amp; County Wexford, Ireland</p>
+    <p style="margin-top:.5rem;">Part of the <a href="https://buffit.co.za" target="_blank" rel="noopener">Buffit Group</a> &nbsp;|&nbsp; &copy; 2026 Buffit Ireland. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('.btn-submit');
+      btn.textContent = '✓ Request Sent! We\'ll be in touch soon.';
+      btn.style.background = '#3A7D44';
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
